@@ -1,0 +1,26 @@
+@supports (scrollbar-gutter: stable) {
+  html { scrollbar-gutter: stable both-edges; }
+}
+
+html, body { overflow-y: scroll; }
+
+/* -------- CV section estilo GitHub -------- */
+/* contenedor con la misma línea y espaciado que usa el tema */
+#notatis-cv-section {
+  border-top: 1px solid var(--color-border-secondary, #d0d7de);
+  padding-top: 1rem;   /* pt-3 */
+  margin-top: 1rem;    /* mt-3 */
+  clear: both;         /* clearfix */
+}
+#notatis-cv-wrap { padding: 0 12px; } /* match padding lateral del sidebar */
+
+/* botón con clases Primer, solo afinamos medidas */
+#notatis-cv-btn.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+#notatis-cv-btn .octicon { vertical-align: text-bottom; }

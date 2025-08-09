@@ -1,3 +1,32 @@
-baseURL = 'https://example.org/'
-languageCode = 'en-us'
-title = 'My New Hugo Site'
+baseURL = "http://localhost/"
+languageCode = "es-ar"
+title = "Notatis"
+theme = "github-style"
+
+[params]
+  author = "Tati"
+  description = "Apuntes, DevOps y caos controlado"
+  enableSearch = true
+  lastmod = true
+  avatar = "/images/avatar.gif"
+  favicon = "/images/github.png"
+  headerIcon = "/images/github-mark-white.png"
+  location = "Argentina"
+  enableGitalk = false
+  custom_css = ["css/custom.css"]
+  custom_js  = ["js/custom.js"]
+
+[outputs]
+  home = ["HTML","RSS","JSON"]
+
+[outputFormats.JSON]
+  mediaType = "application/json"
+  baseName = "index"
+  isPlainText = true
+
+[frontmatter]
+  lastmod = ["lastmod", ":fileModTime", ":default"]
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
